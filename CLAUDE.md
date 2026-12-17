@@ -1,7 +1,7 @@
 # Koko Systems website
 
 Static site for Koko Systems, a one-person indie game studio. Live at https://koko.systems via GitHub Pages.
-First game: Critter Escape (tap-to-escape animal puzzle, Unity, Android).
+First game: Petto Jam, store title "Petto Jam: Tap Away Puzzle" (tap-away animal puzzle, Unity, Android; working title was Critter Escape).
 
 ## Structure
 - `index.html`: home page (hero mini-puzzle, Games, Contact)

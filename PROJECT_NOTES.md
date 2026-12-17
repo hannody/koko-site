@@ -3,7 +3,7 @@
 Read CLAUDE.md first (the owner's rules and design tokens). This file records what exists, why, and how it works. It holds no secrets.
 
 ## What this is
-- Static site for Koko Systems, a one-person indie game studio. First game: Critter Escape.
+- Static site for Koko Systems, a one-person indie game studio. First game: Petto Jam (working title Critter Escape).
 - Live at https://koko.systems (HTTPS). Repo: github.com/hannody/koko-site, public, `main` branch, GitHub Pages served from the repo root.
 - Stack: plain HTML, CSS and vanilla JS only. No frameworks, no build step.
 
